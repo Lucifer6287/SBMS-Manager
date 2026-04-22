@@ -93,7 +93,7 @@ server {
 ### Step 4 — Login
 Default credentials (seeded from schema.sql):
 - **Email:** admin@sbms.in
-- **Password:** @mahato@6287
+- **Password:** *******
 
 ---
 
@@ -135,7 +135,7 @@ Default credentials (seeded from schema.sql):
 ## 🔒 Default Login
 ```
 Email:    admin@sbms.in
-Password: @mahato@6287
+Password: ************
 ```
 
 > ⚠️ Change the default password immediately in Admin Panel → User Management after first login.
