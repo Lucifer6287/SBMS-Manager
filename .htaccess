@@ -1,0 +1,23 @@
+# SBMS .htaccess — fixes directory listing and routing
+DirectoryIndex index.php index.html
+
+# Prevent directory browsing
+Options -Indexes
+
+# Allow pretty URLs (optional)
+RewriteEngine On
+
+# Redirect root to index.php
+RewriteRule ^$ index.php [L]
+
+# Block access to sensitive files
+<FilesMatch "\.(sql|json|md|log)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Allow CSS/JS/images
+<FilesMatch "\.(css|js|png|jpg|gif|ico|woff|woff2)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>

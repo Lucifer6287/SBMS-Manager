@@ -1,0 +1,6 @@
+Options -Indexes
+# Allow file downloads
+<FilesMatch "\.(pdf|doc|docx|jpg|jpeg|png|gif)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
